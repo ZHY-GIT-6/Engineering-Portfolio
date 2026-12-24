@@ -11,6 +11,7 @@
 - SolidWorks 三维建模与装配设计
 - CAD 二维工程制图
 - 机械机构设计与运动仿真
+- - Abaqus有限元建模与CAE仿真
 - RobotStudio 虚拟仿真与运动逻辑配置
 - Python / PyTorch
 - 工业机器视觉与缺陷检测
