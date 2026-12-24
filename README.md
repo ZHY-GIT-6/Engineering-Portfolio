@@ -1,28 +1,65 @@
 # 祝浩云 | 个人工程作品集
 
+**[在线浏览个人工程作品集](https://zhy-git-6.github.io/Engineering-Portfolio/)**
+
 ## 个人简介
 
-智能制造技术专业硕士研究生，本科专业为智能制造工程，研究方向涉及机械结构设计、智能制造及工业机器视觉。
+南昌航空大学智能制造技术专业硕士研究生，本科专业为智能制造工程，研究方向涉及机械结构设计、智能制造及工业机器视觉。
 
 ## 专业技能
 
 - SolidWorks 三维建模与装配设计
-- CAD 工程制图
+- CAD 二维工程制图
 - 机械机构设计与运动仿真
+- RobotStudio 虚拟仿真与运动逻辑配置
 - Python / PyTorch
 - 工业机器视觉与缺陷检测
 
 ## 机械设计项目
 
-### 航空发动机轴承三维点云采集平台
+### 1. 航空发动机轴承三维点云采集平台
 
-完成整机机械结构设计、关键机构建模、
-装配配合及虚拟运动仿真。
+面向航空发动机轴承三维点云采集需求，完成整机机械结构设计、关键机构三维建模、装配配合及虚拟运动仿真。
 
-项目成果：
-- SolidWorks 三维模型
+**主要机构：**
+
+- 铝型材机架与龙门移动机构
+- 机械臂与三爪卡盘
+- 旋转平台与剪叉升降机构
+- 丝杠直线进给机构
+
+**项目成果：**
+
+- SolidWorks 整机及零部件三维模型
 - 虚拟运动仿真视频
-- 项目介绍 PPT
-- 项目介绍 PDF
+- 机械结构设计介绍 PPT 及 PDF
 
-[查看完整项目及下载资料](https://github.com/ZHY-GIT-6/Engineering-Portfolio/releases/tag/bearing-platform-v1.0)
+[在线查看项目](https://zhy-git-6.github.io/Engineering-Portfolio/#structure) | [项目介绍及公开展示资料](https://github.com/ZHY-GIT-6/Engineering-Portfolio/releases/tag/bearing-platform-v1.0)
+
+### 2. 铝蜂窝板全自动高速封边机建模与仿真
+
+基于已有整机模型，完成部分机械零部件三维建模、整机功能机构分析、二维工程图转换及RobotStudio虚拟运动仿真。
+
+**主要机构：**
+
+- 进料及压料输送机构
+- 涂胶机械手
+- 封边带压贴机构
+- 齐头切断机构
+- 仿形修边机构
+- 仿形刮边机构
+
+**项目成果：**
+
+- 整机及关键机构三维结构展示
+- 1张整机总装工程图
+- 4张关键机构装配工程图
+- 4张典型零部件工程图
+- RobotStudio虚拟运动仿真视频
+- 14页项目介绍PDF
+
+[在线查看项目](https://zhy-git-6.github.io/Engineering-Portfolio/edge-banding-machine/) | [项目介绍及公开展示资料](https://github.com/ZHY-GIT-6/Engineering-Portfolio/releases/tag/edge-banding-machine-v1.0)
+
+## 技术交流
+
+本作品集用于个人工程能力展示与技术交流。原始三维模型及可编辑工程源文件不公开提供下载，如需进一步了解项目设计细节，请通过简历中的联系方式联系本人。
