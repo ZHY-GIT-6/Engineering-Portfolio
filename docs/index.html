@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>祝浩云 | 工程作品集</title>
-<meta name="description" content="祝浩云的机械设计与智能制造工程作品集，展示航空发动机轴承三维点云采集平台结构设计和SolidWorks运动仿真。">
+<meta name="description" content="祝浩云的机械设计与智能制造工程作品集，展示航空发动机轴承三维点云采集平台、铝蜂窝板全自动高速封边机建模与仿真。">
 <style>
 :root{--bg:#f5f7fa;--navy:#132b40;--blue:#156b88;--ink:#182e42;--muted:#586b7b;--line:#dce5ea;--white:#fff;--max:1180px;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",system-ui,sans-serif;line-height:1.75}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #25a9d0;outline-offset:3px}
@@ -20,7 +20,7 @@ dialog{padding:0;border:0;border-radius:12px;max-width:min(96vw,1100px);max-heig
 </style>
 </head>
 <body>
-<nav><div class="nav-inner"><a class="brand" href="#top">祝浩云 / 工程作品集</a><div class="links"><a href="#about">关于我</a><a href="#structure">机构设计</a><a href="#simulation">运动仿真</a><a href="#results">项目成果</a></div></div></nav>
+<nav><div class="nav-inner"><a class="brand" href="#top">祝浩云 / 工程作品集</a><div class="links"><a href="#projects">作品目录</a><a href="#about">关于我</a><a href="#structure">机构设计</a><a href="#simulation">运动仿真</a><a href="#results">项目成果</a></div></div></nav>
 <header class="hero" id="top"><div class="wrap hero-grid"><div>
   <div class="eyebrow">机械结构设计 · 智能制造 · 工业机器视觉</div>
   <h1>航空发动机轴承<br>三维点云采集平台</h1>
@@ -28,6 +28,8 @@ dialog{padding:0;border:0;border-radius:12px;max-width:min(96vw,1100px);max-heig
   <div class="actions"><a class="btn primary" href="#simulation">观看运动仿真</a><a class="btn ghost" href="#results">查看项目成果</a></div>
 </div><figure class="image"><img src="assets/assembly.jpg" alt="航空发动机轴承三维点云采集平台整机等轴测CAD模型"><figcaption class="image-caption">整机三维结构 · SolidWorks 模型</figcaption></figure></div></header>
 <main>
+<section id="projects" style="background:#fff;padding:35px 0;border-bottom:1px solid var(--line)"><div class="wrap"><div class="section-head"><div><h2>机械工程项目</h2><p>整机机构设计、工程制图与虚拟仿真。</p></div></div><div class="evidence-list" style="margin-top:0"><article class="evidence"><h3>航空发动机轴承三维点云采集平台</h3><p>上部扫描端定位、下部工件夹持及旋转升降机构的结构设计与运动仿真。</p><div style="margin-top:14px"><a class="btn outline" href="#structure">查看轴承平台</a></div></article><article class="evidence"><h3>铝蜂窝板全自动高速封边机</h3><p>整机功能分析、部分零件建模、9张工程图展示与 RobotStudio 板材输送仿真。</p><div style="margin-top:14px"><a class="btn light" href="edge-banding-machine/index.html">查看封边机项目</a></div></article></div></div></section>
+
 <section class="intro" id="about"><div class="wrap"><h2>关于我</h2><p>祝浩云，智能制造技术专业硕士研究生，本科专业为智能制造工程。具备机械结构设计、三维建模、运动仿真和工业机器视觉交叉实践背景。</p><div class="skills"><span class="tag">SolidWorks</span><span class="tag">CAD 工程制图</span><span class="tag">机构设计与虚拟装配</span><span class="tag">Python / PyTorch</span><span class="tag">工业缺陷检测</span></div></div></section>
 <section id="structure"><div class="wrap"><div class="section-head"><div><h2>整机与关键机构设计</h2><p>上部扫描端调整位置与姿态，下部工件端完成夹持、周向和高度调整。</p></div></div>
 <div class="card-grid">
@@ -47,7 +49,7 @@ dialog{padding:0;border:0;border-radius:12px;max-width:min(96vw,1100px);max-heig
 <article class="evidence"><h3>旋转传动</h3><div class="pair"><figure><img src="assets/rot_mesh.jpg" alt="00:16.7齿轮啮合局部" loading="lazy"><figcaption>00:16.7 · 齿轮啮合局部</figcaption></figure><figure><img src="assets/rot_second.jpg" alt="00:19上部卡盘另一方位" loading="lazy"><figcaption>00:19 · 上部卡盘方位</figcaption></figure></div><p>录屏中可见传动齿轮啮合与上部卡盘方位变化。</p></article>
 <article class="evidence"><h3>进给与剪叉联动</h3><div class="pair"><figure><img src="assets/lift_low.jpg" alt="00:06.3平台低位" loading="lazy"><figcaption>00:06.3 · 平台低位</figcaption></figure><figure><img src="assets/lift_high.jpg" alt="00:07.7剪叉展开平台抬升" loading="lazy"><figcaption>00:07.7 · 剪叉展开</figcaption></figure></div><p>滑块位置与剪叉杆夹角同步变化，展示平台升降运动链。</p></article>
 </div>
-<div class="note">验证范围：当前成果为三维建模、虚拟装配与运动展示；尚未进行实物载荷、刚度、精度及实际扫描效果测试。</div></div></section>
+</div></section>
 <section id="results"><div class="wrap"><div class="section-head"><div><h2>项目成果与技术交流</h2><p>通过结构模型、运动状态对比与仿真录屏，展示整机设计及各机构配合关系。</p></div></div>
 <div class="card-grid">
 <article class="card"><div class="body"><h3>整机三维建模</h3><p>完成机架、龙门移动、机械臂、装夹、旋转及升降进给机构的三维结构设计。</p></div></article>
