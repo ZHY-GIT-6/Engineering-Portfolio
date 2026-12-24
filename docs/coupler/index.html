@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>17型车钩三态建模与有限元分析 | 祝浩云工程作品集</title><meta name="description" content="SolidWorks闭锁位、开锁位与全开位装配建模，以及Abaqus钩体牵引工况有限元试算。"><style>
+:root{--navy:#132b40;--ink:#182e42;--blue:#156b88;--muted:#586b7b;--bg:#f5f7fa;--line:#dce5ea;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Noto Sans SC","Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}a{color:inherit}button{font:inherit}button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #36afcd;outline-offset:3px}.wrap{max-width:var(--max);padding:0 26px;margin:auto}
+nav{background:var(--navy);border-bottom:1px solid #ffffff20;position:sticky;top:0;z-index:9;color:#fff}.nav-inner{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 26px}.brand{font-size:17px;font-weight:750;text-decoration:none;white-space:nowrap}.links{display:flex;gap:20px;flex-wrap:wrap}.links a{font-size:14px;color:#dde8ed;text-decoration:none}.links a:hover{text-decoration:underline}
+.hero{background:var(--navy);color:#fff;padding:46px 0 36px}.hero-top{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:end}.eyebrow{font-size:13px;color:#aad8e8;letter-spacing:.12em;font-weight:700}h1{font-size:clamp(30px,4.2vw,52px);line-height:1.25;letter-spacing:-.035em;margin:12px 0 12px}.hero p{font-size:16px;max-width:690px;color:#d7e8ef;margin:0}.actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}.btn{border-radius:8px;text-decoration:none;padding:11px 18px;line-height:1.45;font-weight:700;display:inline-block;background:#56b7d1;color:#0e293c}.btn.secondary{background:transparent;border:1px solid #a7c1cd;color:white}.hero figure{margin:30px 0 0;border:1px solid #ffffff30;background:#eef1f4;border-radius:14px;overflow:hidden}.hero figure img{width:100%;height:auto;display:block;min-height:140px;object-fit:contain}.hero figcaption{color:#426178;font-size:13px;text-align:center;background:#e0e9ee;padding:8px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);background:#fff}.metric{text-align:center;padding:24px 12px;border-right:1px solid var(--line)}.metric:last-child{border-right:0}.metric strong{font-size:31px;line-height:1.2;display:block;color:var(--blue);letter-spacing:-.04em}.metric span{font-size:13px;color:var(--muted)}
+section{scroll-margin-top:80px;padding:50px 0}.white{background:white;border-bottom:1px solid var(--line)}.section-head{margin-bottom:24px}.section-head h2{font-size:clamp(24px,3.5vw,34px);line-height:1.3;letter-spacing:-.035em;margin:0 0 8px}.section-head p{color:var(--muted);margin:0;max-width:800px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:24px}.panel h3{font-size:20px;margin:0 0 8px}.panel p{margin:0;color:var(--muted)}.panel ul{padding-left:21px;margin:10px 0 0}.panel li{margin:6px 0}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tag{background:#e6f0f5;color:#22536c;padding:4px 9px;border-radius:5px;font-weight:600;font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;counter-reset:stage}.stage{background:white;border:1px solid var(--line);border-top:3px solid var(--blue);padding:17px 17px 15px;border-radius:10px;position:relative}.stage h3{margin:0 0 7px;font-size:17px}.stage p{margin:0;font-size:14px;color:var(--muted)}.note{border-left:3px solid #4586a0;background:#eaf2f6;padding:12px 16px;font-size:14px;color:#355568;margin-top:18px;border-radius:0 8px 8px 0}
+figure{margin:0}.draw{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}.draw img{display:block;width:100%;max-height:580px;object-fit:contain;background:#fff;cursor:zoom-in}.draw figcaption{padding:10px 14px;color:var(--muted);font-size:13px;background:#eff3f6;border-top:1px solid var(--line)}.total{margin-bottom:22px}.systems{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.system{padding:14px 17px;background:white;border:1px solid var(--line);border-radius:10px}.system h3{margin:0 0 5px;font-size:16px}.system p{font-size:14px;margin:0;color:var(--muted)}
+.mech{display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:center;padding:24px 0;border-top:1px solid var(--line)}.mech:first-of-type{border-top:0}.mech h3{font-size:23px;margin:0 0 8px;line-height:1.3}.mech p{margin:0 0 12px;color:var(--muted)}.mech dl{margin:0;border-top:1px solid var(--line)}.mech dl div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.mech dt{font-weight:700}.mech dd{margin:0;color:var(--muted)}.mech .draw img{height:350px}.parts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.part{border:1px solid var(--line);border-radius:13px;background:white;overflow:hidden}.part img{height:310px;width:100%;object-fit:contain;display:block;cursor:zoom-in}.part .copy{padding:18px;border-top:1px solid var(--line)}.part h3{font-size:19px;margin:0 0 5px}.part p{margin:0;color:var(--muted);font-size:14px}.part .small{font-size:13px;margin-top:9px;color:#22536c;font-weight:650}
+.video{background:white;border-radius:14px;border:1px solid var(--line);overflow:hidden}.video video{display:block;width:100%;aspect-ratio:1280/544;background:#15202d}.video figcaption{padding:13px 17px;font-size:14px;color:var(--muted)}.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.frames figure{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}.frames img{width:100%;display:block;cursor:zoom-in}.frames figcaption{padding:9px 12px;font-size:13px;color:var(--muted)}.scope{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}.scope h3{font-size:17px;margin:0 0 7px}.scope p{margin:0;color:var(--muted);font-size:14px}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.results .panel{padding:20px}.results h3{font-size:18px}.results p{font-size:14px}footer{background:var(--navy);color:#d8e5ec;padding:25px 0;font-size:14px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot a{color:#e3f4fa}
+dialog{border:0;padding:0;border-radius:12px;max-width:96vw;max-height:94vh;box-shadow:0 10px 50px #0007}dialog::backdrop{background:#091725dd}dialog img{max-width:95vw;max-height:82vh;object-fit:contain;display:block;margin:auto}.dialog-bar{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:10px 15px}.close{background:white;border:1px solid var(--line);padding:5px 12px;border-radius:5px;cursor:pointer}
+@media(max-width:800px){.wrap,.nav-inner{padding-left:18px;padding-right:18px}.nav-inner{flex-wrap:wrap;gap:5px}.links{gap:14px}.links a{font-size:12px}.brand{font-size:15px}.hero{padding:32px 0}.hero-top,.cols,.mech{grid-template-columns:1fr;gap:14px}.actions{justify-content:start}.hero figure{margin-top:20px}.flow,.systems{grid-template-columns:repeat(2,1fr)}section{padding:36px 0;scroll-margin-top:105px}.mech .draw img{height:290px}.part img{height:230px}.results{grid-template-columns:1fr}.panel{padding:18px}.metric strong{font-size:26px}.metric span{font-size:12px}}
+@media(max-width:480px){.flow,.systems,.parts,.scope{grid-template-columns:1fr}.frames{grid-template-columns:1fr}.frames figure{max-width:100%}.mech .draw img{height:260px}.part img{height:260px}.metric{padding:17px 5px}.metric strong{font-size:24px}.metric span{font-size:11px}h1{font-size:32px}.hero p{font-size:15px}.nav-inner{gap:7px}}
+@media print{nav,.actions,footer,dialog,video{display:none!important}body{background:white}.hero{padding:15px 0;background:white;color:var(--ink)}.hero p,.eyebrow{color:var(--muted)}.hero figure{margin:15px 0}.wrap{max-width:none;padding:0 12px}.metrics{break-inside:avoid}.section-head{margin-bottom:10px}section{padding:20px 0}.mech,.part,.stage,.panel,.draw,.frames figure{break-inside:avoid}.mech .draw img{height:245px}.part img{height:220px}.frames{display:grid}.video{display:none}.section-head h2{font-size:24px}h1{font-size:34px}}
+
+.project-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.project-card h3{font-size:18px;line-height:1.45;margin:0 0 8px}.project-card p{font-size:14px;color:var(--muted);margin:0}.project-btn{display:inline-block;padding:10px 18px;font-size:14px;font-weight:700;text-decoration:none;line-height:1.55;border:1px solid transparent;border-radius:8px}.project-outline{color:var(--navy);border-color:#b9cad4;background:#fff}.project-active{background:var(--blue);color:#fff}.project-btn:hover{filter:brightness(.96)}
+.total img,.mech .draw img{height:auto;max-height:none;object-fit:contain}.part img{height:360px;object-fit:contain;background:#fff}
+#viewer{width:min(96vw,1460px);max-width:96vw;max-height:94vh;overflow:hidden;margin:auto;background:#fff}#viewer .viewer-area{height:min(76vh,900px);overflow:auto;overscroll-behavior:contain;display:block;background:#e9eef2}#viewer img{display:block;width:auto;height:auto;max-width:none;max-height:none;object-fit:contain;margin:0 auto;background:white}#viewer .dialog-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 14px;border-top:1px solid var(--line)}#viewer .viewer-title{font-size:14px;font-weight:700;flex:1;min-width:180px}#viewer .zoom-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}#viewer .zoom-controls button{border:1px solid #b9cad4;background:#fff;padding:6px 10px;border-radius:6px;cursor:pointer;font-size:13px;white-space:nowrap}#viewer .zoom-controls button:disabled{opacity:.45;cursor:default}#viewer .zoom-label{min-width:48px;text-align:center;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}#viewer .close{background:var(--navy);color:white;border-color:var(--navy)}
+@media(max-width:760px){.project-list{grid-template-columns:1fr}#viewer .viewer-area{height:70vh}#viewer .dialog-bar{gap:7px}#viewer .zoom-controls{gap:5px}.part img{height:280px}}
+
+
+#viewer[open]{display:flex;flex-direction:column;max-height:94vh;max-height:94dvh}
+#viewer .viewer-header{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 14px;background:#fff;border-bottom:1px solid var(--line);z-index:1}
+#viewer .viewer-title{min-width:0;overflow-wrap:anywhere;flex:1;font-size:15px}
+#viewer .viewer-exit{flex:0 0 auto;display:flex;align-items:center;gap:6px;background:var(--navy);color:white;border:1px solid var(--navy);border-radius:7px;padding:6px 12px;font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer}
+#viewer .viewer-exit span{font-size:20px;line-height:1}
+#viewer .viewer-area{flex:1 1 auto;min-height:0;touch-action:none;user-select:none;-webkit-user-select:none;cursor:default}
+#viewer .viewer-area.can-pan{cursor:grab}#viewer .viewer-area.dragging{cursor:grabbing}
+#viewer .viewer-area img{pointer-events:none;-webkit-user-drag:none;user-select:none}
+#viewer .dialog-bar{flex:0 0 auto;background:white;justify-content:space-between}
+#viewer-help{font-size:13px;color:var(--muted)}
+@media(max-width:760px){#viewer .viewer-header,#viewer .dialog-bar{padding:8px 10px}#viewer .dialog-bar{justify-content:center}#viewer-help{width:100%;text-align:center}#viewer .viewer-exit{padding:5px 9px}}
+
+
+/* reducer project */
+.project-list,.project-directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.project-card{display:flex;flex-direction:column}.project-card p{flex:1}.project-btn{align-self:start}.project-card h3{line-height:1.4}.hero-img{margin:0;background:#f4f6f8;border-radius:16px;overflow:hidden;border:1px solid #ffffff35;align-self:center}.hero-img img{display:block;width:100%;height:clamp(320px,42vw,475px);object-fit:contain;background:#edf2f6;cursor:zoom-in}.hero-img figcaption{font-size:13px;color:#486477;text-align:center;background:#edf4f7;padding:7px}.reducer-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.reducer-hero h1{max-width:650px}.reducer-hero .actions{margin-top:24px}.reducer-hero p{max-width:630px}.section-head p{max-width:870px}.process-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.process-step{background:white;border:1px solid var(--line);border-radius:12px;padding:19px 15px;border-top:3px solid #156b88}.process-step h3{margin:0 0 7px;font-size:17px;line-height:1.45}.process-step p{margin:0;color:var(--muted);font-size:14px}.lead-text{margin:0 0 22px;max-width:1020px;color:var(--ink);font-size:16px}.data-shell{overflow-x:auto;background:white;border:1px solid var(--line);border-radius:14px}.data-table{border-collapse:collapse;width:100%;min-width:640px;text-align:center;font-size:15px}.data-table th{background:#e9f2f6;color:#24566d;font-weight:700;padding:14px 10px;white-space:nowrap}.data-table td{padding:14px 10px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.data-table tr.active{background:#edf7fa;font-weight:700;color:#12647d}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}.metric{padding:18px 20px;background:white;border:1px solid var(--line);border-radius:13px}.metric span{display:block;color:var(--muted);font-size:14px}.metric strong{font-size:30px;display:block;color:#146b85;font-weight:750;line-height:1.45;white-space:nowrap}.model-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.model-tile{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.model-tile img{display:block;width:100%;height:300px;object-fit:contain;background:#f1f4f6;cursor:zoom-in}.model-tile figcaption{padding:12px 16px;color:var(--muted);font-size:14px}.model-tile figcaption b{display:block;color:var(--ink);font-size:17px;margin-bottom:3px}.pair-card{border-radius:16px;background:#fff;border:1px solid var(--line);padding:16px;margin:0 0 18px}.pair-card h3{margin:0;font-size:21px}.pair-card p{margin:4px 0 15px;color:var(--muted);font-size:15px}.drawing-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:13px;align-items:stretch}.drawing-pair figure{display:flex;flex-direction:column;margin:0;background:#f3f6f8;border:1px solid var(--line);border-radius:10px;overflow:hidden}.drawing-pair img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:contain;cursor:zoom-in;min-height:0}.drawing-pair figure:nth-child(2) img{aspect-ratio:1.414;background:#fff}.drawing-pair figcaption{color:#486477;text-align:center;font-size:13px;background:#edf3f6;padding:7px}.assembly-sheet{margin:0 0 24px;border-radius:15px;background:white;border:1px solid var(--line);overflow:hidden}.assembly-sheet img{display:block;width:100%;height:auto;object-fit:contain;cursor:zoom-in}.assembly-sheet figcaption{padding:12px 16px;color:var(--muted);font-size:14px}.results-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.results-grid .metric{padding:17px}.results-grid .metric strong{font-size:26px}
+@media(max-width:900px){.project-list,.project-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.reducer-hero{grid-template-columns:1fr;gap:26px}.hero-img img{max-height:390px}.process-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.results-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.model-tile img{height:255px}}@media(max-width:650px){.project-list,.project-directory,.model-grid{grid-template-columns:1fr}.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{padding:12px}.metric strong{font-size:24px}.drawing-pair{grid-template-columns:1fr}.drawing-pair img{height:auto;max-height:280px}.drawing-pair figure:nth-child(2) img{max-height:none}.hero-img img{height:310px}.model-tile img{height:auto;aspect-ratio:4/3}.data-table{min-width:590px}.pair-card{padding:12px}.results-grid .metric strong{font-size:23px}}
+.reducer-hero .actions{justify-content:flex-start}.reducer-hero figure.hero-img{margin:0}.reducer-hero figure.hero-img img{height:clamp(320px,42vw,475px);min-height:0}.metrics{border:0;background:transparent}.drawing-pair figure img{height:auto;flex:1}.result-grid .metric{border-right:1px solid var(--line)}@media(max-width:900px){.reducer-hero figure.hero-img img{height:390px}}@media(max-width:650px){.reducer-hero figure.hero-img img{height:310px}}
+
+.project-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+.states{grid-template-columns:repeat(3,minmax(0,1fr))}
+.states .model-tile img{height:clamp(210px,25vw,330px)}
+.cae-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cae-grid .model-tile img{height:auto;aspect-ratio:4/3;object-fit:contain;background:#1d344c}
+.cae-grid .model-tile figcaption{padding:16px 18px;line-height:1.7}
+.detail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.specs{margin:0;padding:0;list-style:none}
+.specs li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.specs li:last-child{border-bottom:0}.specs b{text-align:right;color:var(--ink)}
+.note.caution{background:#fff6e9;border-left-color:#b87722;color:#744b1a;margin-top:12px}
+.result-value{font-size:22px;font-weight:750;color:var(--blue);margin:6px 0 4px}
+.cae-grid .model-tile{display:flex;flex-direction:column}
+.cae-grid figcaption{flex:1}
+.cae-grid p{margin:5px 0}
+.tip{font-size:13px;color:var(--muted);margin:0 0 14px}
+@media(max-width:900px){.states{grid-template-columns:repeat(3,minmax(0,1fr))}.states .model-tile img{height:210px}}
+@media(max-width:650px){.project-list,.states,.cae-grid,.detail{grid-template-columns:1fr}.states .model-tile img{height:auto;aspect-ratio:4/3}.specs li{font-size:13px}.detail .panel{padding:16px}}
+</style></head><body>
+<nav><div class="wrap nav-inner"><a class="brand" href="../index.html">祝浩云 / 工程作品集</a><div class="links"><a href="#projects">作品目录</a><a href="#modeling">三维建模</a><a href="#cae">CAE 前处理</a><a href="#results">仿真云图</a><a href="#summary">项目成果</a></div></div></nav>
+<header class="hero" id="top"><div class="wrap reducer-hero"><div><div class="eyebrow">机械结构建模 · 有限元分析</div><h1>17型车钩<br>三态建模与有限元分析</h1><p>使用 SolidWorks 完成车钩关键零部件建模与三态装配，并在 Abaqus 中开展钩体牵引工况有限元试算，展示三维建模、有限元前处理、求解与结果后处理的工作流程。</p><div class="actions"><a class="btn" href="#modeling">查看三态模型</a><a class="btn secondary" href="#results">查看 CAE 云图</a><a class="btn secondary" href="assets/project-introduction.pdf" target="_blank" rel="noopener">项目介绍 PDF</a></div></div><figure class="hero-img"><img src="assets/locked.png" alt="17型车钩闭锁位三维装配模型"><figcaption>SolidWorks｜闭锁位装配模型</figcaption></figure></div></header>
+<main><section id="projects" style="background:#fff;padding:35px 0;border-bottom:1px solid var(--line)"><div class="wrap"><div class="section-head"><h2>机械工程项目</h2><p>机械结构设计、工程制图与虚拟仿真。</p></div><div class="project-list"><article class="project-card"><h3>航空发动机轴承三维点云采集平台</h3><p>上部扫描端定位、下部工件夹持及旋转升降机构的结构设计与运动仿真。</p><div style="margin-top:14px"><a class="project-btn project-outline" href="../index.html#structure">查看轴承平台</a></div></article><article class="project-card"><h3>铝蜂窝板全自动高速封边机</h3><p>整机功能分析、部分零件建模、9张工程图展示与 RobotStudio 板材输送仿真。</p><div style="margin-top:14px"><a class="project-btn project-outline" href="../edge-banding-machine/index.html">查看封边机项目</a></div></article><article class="project-card"><h3>带式输送机斜齿圆柱齿轮减速器</h3><p>四组工况需求分析、参数设计、SolidWorks 三维建模及二维工程图制作。</p><div style="margin-top:14px"><a class="project-btn project-outline" href="../reducer/index.html">查看减速器项目</a></div></article><article class="project-card"><h3>17型车钩三态建模与有限元分析</h3><p>SolidWorks闭锁位、开锁位与全开位装配建模，以及Abaqus钩体牵引工况有限元试算。</p><div style="margin-top:14px"><a class="project-btn project-active" href="#modeling">查看车钩项目</a></div></article></div></div></section>
+<section id="modeling"><div class="wrap"><div class="section-head"><h2>SolidWorks 三维建模与装配</h2><p>根据车钩主要零部件及相互配合关系，建立钩体、钩舌、锁铁、销轴与下锁销机构的三维模型，并分别制作闭锁位、开锁位、全开位装配。</p></div>
+<div class="systems"><article class="system"><h3>钩体与钩舌</h3><p>17型钩体、16H钩舌、钩舌销等，构成车钩的主要连接结构。</p></article><article class="system"><h3>锁闭与释放</h3><p>锁铁、钩舌推铁等零部件，表达锁闭与解除锁定的配合关系。</p></article><article class="system"><h3>下锁销机构</h3><p>下锁销、下锁销杆、下锁销转轴等，传递开锁动作。</p></article></div>
+<h3 style="margin:26px 0 6px;font-size:21px">三种工作状态</h3><p class="tip">点击模型图片可放大，滚轮缩放后拖动查看细节。</p><div class="model-grid states"><figure class="model-tile"><img src="assets/locked.png" alt="闭锁位"><figcaption><b>闭锁位</b>钩舌处于闭合位置，锁铁保持锁定状态。</figcaption></figure><figure class="model-tile"><img src="assets/unlocked.png" alt="开锁位"><figcaption><b>开锁位</b>锁定关系解除，为钩舌打开提供条件。</figcaption></figure><figure class="model-tile"><img src="assets/open.png" alt="全开位"><figcaption><b>全开位</b>钩舌打开，形成待连挂状态。</figcaption></figure></div><div class="note">展示内容为三个静态装配状态的模型对比，不代表车钩连挂过程的动态试验或运动性能验证。</div></div></section>
+<section id="cae" class="white"><div class="wrap"><div class="section-head"><h2>Abaqus 有限元前处理</h2><p>分析对象为钩体单件。根据牵引条件定义材料参数、划分网格、设置约束与加载表面，建立静力分析模型。</p></div><p class="tip">点击网格及载荷图片可查看原图。</p><div class="cae-grid"><figure class="model-tile"><img src="assets/mesh.png" alt="钩体网格划分"><figcaption><b>钩体网格划分</b>复杂曲面钩体采用 C3D10 十节点二次四面体单元离散。</figcaption></figure><figure class="model-tile"><img src="assets/load.png" alt="边界条件与加载区域"><figcaption><b>边界条件与加载区域</b>钩尾连接孔施加位移约束，钩头两处孔面沿全局 X 正向施加表面牵引载荷。</figcaption></figure></div><div class="detail"><article class="panel"><h3>材料与网格</h3><p>定义钩体线弹性材料属性，并针对复杂几何结构划分二次四面体网格。</p></article><article class="panel"><h3>边界条件与静力求解</h3><p>根据简化牵引工况建立约束、确定载荷作用区域与方向，并创建静力分析步完成求解。</p></article></div></div></section>
+<section id="results"><div class="wrap"><div class="section-head"><h2>牵引工况仿真结果</h2><p>通过 Abaqus/Standard 完成牵引工况的初步求解，提取位移、等效应力、最大主应变及节点反力云图，观察钩体的力学响应。</p></div><p class="tip">保留原始云图与图例，点击图片可放大查看。变形显示采用软件可视化比例。</p><div class="cae-grid"><figure class="model-tile"><img src="assets/displacement.png" alt="位移云图 · U, Magnitude"><figcaption><b>位移云图 · U, Magnitude</b><p>观察钩体在简化牵引工况下的整体位移分布与变形趋势。</p></figcaption></figure><figure class="model-tile"><img src="assets/stress.png" alt="等效应力云图 · S, Mises"><figcaption><b>等效应力云图 · S, Mises</b><p>提取等效应力分布，观察连接区域和几何过渡部位的应力集中。</p></figcaption></figure><figure class="model-tile"><img src="assets/strain.png" alt="最大主应变云图 · E, Max. Principal"><figcaption><b>最大主应变云图 · E, Max. Principal</b><p>提取最大主应变分布，观察局部变形集中区域。</p></figcaption></figure><figure class="model-tile"><img src="assets/reaction.png" alt="反力云图 · RF, Magnitude"><figcaption><b>反力云图 · RF, Magnitude</b><p>展示约束位置的节点反力分布。</p></figcaption></figure></div></div></section>
+<section id="summary" class="white"><div class="wrap"><div class="section-head"><h2>项目成果与技术交流</h2><p>从三维结构表达、装配状态建模延伸至有限元求解与结果分析。</p></div><div class="systems"><article class="system"><h3>三维结构与三态装配</h3><p>17型车钩关键部件、闭锁位、开锁位及全开位模型。</p></article><article class="system"><h3>有限元前处理</h3><p>钩体材料、四面体网格、边界约束及牵引载荷定义。</p></article><article class="system"><h3>CAE 结果展示</h3><p>四类云图与线弹性试算结果解释，识别局部高应力区域。</p></article></div><div style="margin-top:20px"><a class="project-btn project-active" href="assets/project-introduction.pdf" target="_blank" rel="noopener">查看完整项目介绍 PDF</a></div><div class="note">公开内容仅用于个人工程能力与项目交流展示。原始三维模型和可编辑工程文件不公开下载；如需进一步技术交流，请通过简历中的联系方式联系本人。</div></div></section>
+</main><footer><div class="wrap foot"><span>祝浩云｜个人工程作品集</span><a href="../index.html#projects">返回作品集目录</a><a href="#top">返回顶部</a></div></footer><dialog id="viewer" aria-labelledby="viewer-title" aria-describedby="viewer-help">
+<div class="viewer-header"><span class="viewer-title" id="viewer-title"></span><button class="close viewer-exit" type="button" aria-label="退出图纸查看器" title="退出 (Esc)"><span aria-hidden="true">×</span> 退出</button></div>
+<div class="viewer-area" id="viewer-area" tabindex="0" aria-label="图纸查看区域，放大后按住并拖动"><img id="viewer-image" alt="" draggable="false"></div>
+<div class="dialog-bar"><span id="viewer-help">滚轮或按钮缩放，放大后按住拖动查看细节</span><div class="zoom-controls"><button type="button" id="zoom-out" aria-label="缩小">−</button><span class="zoom-label" id="zoom-label">100%</span><button type="button" id="zoom-in" aria-label="放大">+</button><button type="button" id="zoom-fit">适合窗口</button><button type="button" id="zoom-original">原图尺寸</button></div></div></dialog><script>
+const viewer=document.getElementById('viewer');
+const area=document.getElementById('viewer-area');
+const image=document.getElementById('viewer-image');
+const label=document.getElementById('zoom-label');
+const title=document.getElementById('viewer-title');
+const minus=document.getElementById('zoom-out'),plus=document.getElementById('zoom-in');
+let zoom=1,minZoom=.05,current=null,drag=null;
+const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
+function fitScale(){
+  return Math.min(1,area.clientWidth/image.naturalWidth,area.clientHeight/image.naturalHeight);
+}
+function canPan(){
+  return area.scrollWidth>area.clientWidth+1||area.scrollHeight>area.clientHeight+1;
+}
+function syncPan(){
+  area.classList.toggle('can-pan',canPan());
+}
+function endDrag(e){
+  if(!drag||(e&&e.pointerId!==drag.id))return;
+  const id=drag.id;drag=null;area.classList.remove('dragging');
+  if(area.hasPointerCapture(id))area.releasePointerCapture(id);
+  syncPan();
+}
+function setZoom(value,reset=false){
+  if(!image.naturalWidth)return;
+  endDrag();
+  const a=area.getBoundingClientRect(),i=image.getBoundingClientRect();
+  const cx=clamp((a.left+area.clientWidth/2-i.left)/(i.width||1),0,1);
+  const cy=clamp((a.top+area.clientHeight/2-i.top)/(i.height||1),0,1);
+  zoom=clamp(value,minZoom,3);
+  image.style.width=Math.max(1,Math.round(image.naturalWidth*zoom))+'px';
+  image.style.height='auto';
+  label.textContent=Math.round(zoom*100)+'%';
+  minus.disabled=zoom<=minZoom+.001;plus.disabled=zoom>=3;
+  if(reset){area.scrollLeft=0;area.scrollTop=0;}
+  else {
+    const offsetX=Math.max(0,(area.clientWidth-image.clientWidth)/2);
+    area.scrollLeft=cx*image.clientWidth+offsetX-area.clientWidth/2;
+    area.scrollTop=cy*image.clientHeight-area.clientHeight/2;
+  }
+  syncPan();
+}
+function fit(){
+  if(!viewer.open||!image.naturalWidth)return;
+  const target=fitScale();minZoom=Math.min(.05,target);
+  setZoom(target,true);
+}
+function show(img){
+  endDrag();current=img;title.textContent=img.alt;
+  image.alt=img.alt;image.style.width='1px';
+  image.onload=()=>requestAnimationFrame(fit);
+  image.src=img.currentSrc||img.src;
+  viewer.showModal();
+  if(image.complete&&image.naturalWidth)requestAnimationFrame(fit);
+  viewer.querySelector('.close').focus();
+}
+for(const img of document.querySelectorAll('.draw img,.part img,.frames img,.model-tile img,.hero-img img,.pair-card img')){
+  img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label',img.alt+'，查看大图');
+  img.addEventListener('click',()=>show(img));
+  img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(img)}});
+}
+minus.addEventListener('click',()=>setZoom(zoom/1.5));
+plus.addEventListener('click',()=>setZoom(zoom*1.5));
+document.getElementById('zoom-fit').addEventListener('click',fit);
+document.getElementById('zoom-original').addEventListener('click',()=>setZoom(1,true));
+area.addEventListener('pointerdown',e=>{
+  if(!viewer.open||drag||!e.isPrimary||(e.pointerType==='mouse'&&e.button!==0)||!canPan())return;
+  const r=area.getBoundingClientRect();
+  if(e.clientX-r.left>=area.clientWidth||e.clientY-r.top>=area.clientHeight)return;
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,left:area.scrollLeft,top:area.scrollTop};
+  area.setPointerCapture(e.pointerId);area.classList.add('dragging');e.preventDefault();
+});
+area.addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  area.scrollLeft=drag.left-(e.clientX-drag.x);area.scrollTop=drag.top-(e.clientY-drag.y);
+  e.preventDefault();
+});
+for(const name of ['pointerup','pointercancel','lostpointercapture'])area.addEventListener(name,endDrag);
+area.addEventListener('wheel',e=>{if(!viewer.open)return;e.preventDefault();setZoom(zoom*(e.deltaY<0?1.21:1/1.21));},{passive:false});
+area.addEventListener('dragstart',e=>e.preventDefault());
+viewer.querySelector('.close').addEventListener('click',()=>viewer.close());
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+viewer.addEventListener('close',()=>{endDrag();if(current)current.focus();current=null;});
+window.addEventListener('resize',()=>{if(viewer.open)syncPan()});
+</script></body></html>
