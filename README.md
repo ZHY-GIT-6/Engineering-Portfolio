@@ -77,6 +77,21 @@
 
 [查看项目详细资料](https://github.com/ZHY-GIT-6/Engineering-Portfolio/releases/tag/reducer-v1.0)
 
+### 4. 17型车钩三态建模与有限元分析
+
+使用SolidWorks完成17型车钩关键零部件建模及闭锁位、开锁位、全开位装配，并使用Abaqus开展钩体牵引工况有限元初步仿真。
+
+项目成果：
+
+- SolidWorks三维建模与三态装配
+- Abaqus有限元前处理及求解
+- 位移、等效应力、最大主应变及反力云图
+- 项目介绍PDF
+
+[查看在线项目](https://zhy-git-6.github.io/Engineering-Portfolio/coupler/)
+
+[查看项目详细资料](https://github.com/ZHY-GIT-6/Engineering-Portfolio/releases/tag/coupler-v1.0)
+
 ## 技术交流
 
 本作品集用于个人工程能力展示与技术交流。原始三维模型及可编辑工程源文件不公开提供下载，如需进一步了解项目设计细节，请通过简历中的联系方式联系本人。
