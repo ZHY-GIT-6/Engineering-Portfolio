@@ -1,6 +1,6 @@
 # 祝浩云 | 个人工程作品集
 
-**[在线浏览个人工程作品集](https://zhy-git-6.github.io/Engineering-Portfolio/)**
+**[在线浏览个人工程部分作品集](https://zhy-git-6.github.io/Engineering-Portfolio/)**
 
 ## 个人简介
 
@@ -59,6 +59,23 @@
 - 14页项目介绍PDF
 
 [在线查看项目](https://zhy-git-6.github.io/Engineering-Portfolio/edge-banding-machine/) | [项目介绍及公开展示资料](https://github.com/ZHY-GIT-6/Engineering-Portfolio/releases/tag/edge-banding-machine-v1.0)
+
+### 3. 带式输送机斜齿圆柱齿轮减速器设计与三维建模
+
+基于 A3、A4、A5、A6 四组不同工况需求，
+完成机械设计资料查阅、传动参数计算、零部件选型、
+机械结构设计、SolidWorks 三维建模及二维工程图制作。
+
+项目成果：
+
+- 四组不同工况减速器设计
+- SolidWorks 三维建模与装配
+- 减速器总装工程图及关键零部件工作图
+- 项目介绍 PDF
+
+[查看在线项目](https://zhy-git-6.github.io/Engineering-Portfolio/reducer/)
+
+[查看项目详细资料](https://github.com/ZHY-GIT-6/Engineering-Portfolio/releases/tag/reducer-v1.0)
 
 ## 技术交流
 
